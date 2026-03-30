@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feature Stories | PULSE Magazine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo">PULSE<span>.</span></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="features.html" class="active">Features</a>
+        <a href="entertainment.html">Entertainment</a>
+        <a href="multimedia.html">Multimedia</a>
+        <a href="team.html">Team</a>
+      </nav>
+      <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a><a href="features.html">Features</a><a href="entertainment.html">Entertainment</a><a href="multimedia.html">Multimedia</a><a href="team.html">Team</a>
+    </nav>
+    <div class="cat-bar">
+      <div class="cat-bar-inner">
+        <a class="cat-link active" href="#">All</a>
+        <a class="cat-link" href="#">Lifestyle</a>
+        <a class="cat-link" href="#">Culture</a>
+        <a class="cat-link" href="#">Technology</a>
+        <a class="cat-link" href="#">Travel</a>
+        <a class="cat-link" href="#">Fashion</a>
+        <a class="cat-link" href="#">Opinion</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="breadcrumb"><a href="../index.html">Home</a> › Feature Stories</div>
+    <h1>Feature Stories</h1>
+    <p>In-depth reporting on the ideas and movements shaping our world</p>
+  </div>
+
+  <section style="padding:4rem 0;">
+    <div class="container">
+
+      <!-- Top Story -->
+      <a href="#" style="display:grid;grid-template-columns:1fr 1fr;gap:0;background:white;border-radius:8px;overflow:hidden;margin-bottom:2.5rem;text-decoration:none;box-shadow:0 4px 20px rgba(0,0,0,0.07);transition:box-shadow 0.3s;" onmouseover="this.style.boxShadow='0 12px 40px rgba(0,0,0,0.14)'" onmouseout="this.style.boxShadow='0 4px 20px rgba(0,0,0,0.07)'" data-reveal id="topStory">
+        <div style="background:linear-gradient(135deg,#2C1A0E,#5C3A22);display:flex;align-items:center;justify-content:center;font-size:8rem;min-height:320px;">🌍</div>
+        <div style="padding:2.5rem;">
+          <span class="tag" style="margin-bottom:0.75rem;display:inline-block;">Cover Story</span>
+          <h2 style="font-family:'Libre Baskerville',serif;font-size:1.7rem;font-weight:700;line-height:1.25;margin-bottom:1rem;color:var(--text);">The African Creative Renaissance: How a New Generation Is Rewriting the Rules</h2>
+          <p style="font-size:0.88rem;color:var(--mid-gray);line-height:1.7;margin-bottom:1.25rem;">From Lagos to Nairobi, a bold new wave of artists, designers, and storytellers is reshaping global culture on its own terms. We spoke with 12 of the continent's most exciting creative voices about what comes next.</p>
+          <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.75rem;color:var(--mid-gray);border-top:1px solid var(--border);padding-top:1rem;">
+            <span>By Aisha Mensah</span><span>·</span><span>Mar 12, 2025</span><span>·</span><span>12 min read</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Category Filter -->
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:2rem;" data-reveal>
+        <button class="btn btn-dark" style="font-size:0.72rem;padding:0.5rem 1rem;" onclick="filter('all',this)">All</button>
+        <button class="btn btn-outline" style="font-size:0.72rem;padding:0.5rem 1rem;" onclick="filter('lifestyle',this)">Lifestyle</button>
+        <button class="btn btn-outline" style="font-size:0.72rem;padding:0.5rem 1rem;" onclick="filter('culture',this)">Culture</button>
+        <button class="btn btn-outline" style="font-size:0.72rem;padding:0.5rem 1rem;" onclick="filter('tech',this)">Technology</button>
+        <button class="btn btn-outline" style="font-size:0.72rem;padding:0.5rem 1rem;" onclick="filter('travel',this)">Travel</button>
+      </div>
+
+      <!-- Articles Grid -->
+      <div class="grid-3" id="articleGrid">
+        <article class="article-card" data-reveal data-delay="1" data-cat="lifestyle">
+          <img src="plant.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-lifestyle">Lifestyle</span><span class="card-date">Mar 10</span></div>
+            <h3 class="card-title">The Slow Living Movement That's Taking Over Our Feeds</h3>
+            <p class="card-excerpt">People are logging off, slowing down, and finding meaning in the mundane.</p>
+            <ul style="margin:0.5rem 0 0.75rem;padding-left:1.1rem;list-style:disc;font-size:0.78rem;color:var(--mid-gray);line-height:2;">
+              <li>Growing 300% year-over-year on TikTok</li>
+              <li>Links to reduced anxiety in studies</li>
+              <li>Backed by psychologists worldwide</li>
+            </ul>
+            <a href="#" class="card-read">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-reveal data-delay="2" data-cat="culture">
+          <img src="fashion.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-culture">Culture</span><span class="card-date">Mar 8</span></div>
+            <h3 class="card-title">Fashion Meets Identity: How Streetwear Became Political</h3>
+            <p class="card-excerpt">A hoodie is never just a hoodie. How a generation uses clothing as protest and pride.</p>
+            <ul style="margin:0.5rem 0 0.75rem;padding-left:1.1rem;list-style:disc;font-size:0.78rem;color:var(--mid-gray);line-height:2;">
+              <li>From Harlem to Paris runways</li>
+              <li>Brands navigating political messaging</li>
+              <li>Youth designers leading the charge</li>
+            </ul>
+            <a href="#" class="card-read">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-reveal data-delay="3" data-cat="tech">
+          <img src="AI.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-tech">Technology</span><span class="card-date">Mar 9</span></div>
+            <h3 class="card-title">AI Is Changing How We Make Music — Is That a Good Thing?</h3>
+            <p class="card-excerpt">Producers and musicians wrestle with the creative and ethical questions AI now forces.</p>
+            <ul style="margin:0.5rem 0 0.75rem;padding-left:1.1rem;list-style:disc;font-size:0.78rem;color:var(--mid-gray);line-height:2;">
+              <li>AI-generated songs hit #1 charts</li>
+              <li>Labels scramble to set new rules</li>
+              <li>Artists speak out on both sides</li>
+            </ul>
+            <a href="#" class="card-read">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-reveal data-cat="travel">
+          <img src="lesotho.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-lifestyle">Travel</span><span class="card-date">Mar 6</span></div>
+            <h3 class="card-title">Why Lesotho Is Africa's Best-Kept Travel Secret</h3>
+            <p class="card-excerpt">Mountains, horses, and a culture entirely its own — the Kingdom in the Sky finally gets its due.</p>
+            <ul style="margin:0.5rem 0 0.75rem;padding-left:1.1rem;list-style:disc;font-size:0.78rem;color:var(--mid-gray);line-height:2;">
+              <li>Visa-free for most African nations</li>
+              <li>Pony trekking through the highlands</li>
+              <li>Budget-friendly & uncrowded</li>
+            </ul>
+            <a href="#" class="card-read">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-reveal data-delay="1" data-cat="lifestyle">
+         <img src="plant.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-lifestyle">Food</span><span class="card-date">Mar 8</span></div>
+            <h3 class="card-title">Plant-Based Diets Are Booming — Here's What the Science Actually Says</h3>
+            <p class="card-excerpt">Beyond the hype and Instagram posts, what eating plant-forward really does to your body.</p>
+            <ul style="margin:0.5rem 0 0.75rem;padding-left:1.1rem;list-style:disc;font-size:0.78rem;color:var(--mid-gray);line-height:2;">
+              <li>Backed by major health institutions</li>
+              <li>Common deficiencies to watch out for</li>
+              <li>Best sources of plant protein</li>
+            </ul>
+            <a href="#" class="card-read">Read More →</a>
+          </div>
+        </article>
+
+        <article class="article-card" data-reveal data-delay="2" data-cat="tech">
+        <img src="solor.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-tech">Green Tech</span><span class="card-date">Mar 7</span></div>
+            <h3 class="card-title">The Solar Revolution Is Quietly Changing Africa's Energy Future</h3>
+            <p class="card-excerpt">Off-grid solar is connecting millions of rural homes to electricity for the first time.</p>
+            <ul style="margin:0.5rem 0 0.75rem;padding-left:1.1rem;list-style:disc;font-size:0.78rem;color:var(--mid-gray);line-height:2;">
+              <li>600 million people still without power</li>
+              <li>Solar now cheaper than diesel generators</li>
+              <li>Start-ups leading the charge</li>
+            </ul>
+            <a href="#" class="card-read">Read More →</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><div class="footer-logo">PULSE<span>.</span></div><p class="footer-tagline">Your guide to the ideas, culture, and conversations shaping the modern world.</p><div class="footer-socials"><a href="#" class="social-btn">𝐟</a><a href="#" class="social-btn">𝕏</a><a href="#" class="social-btn">▶</a><a href="#" class="social-btn">◎</a></div></div>
+        <div class="footer-col"><h4>Sections</h4><ul><li><a href="features.html">Features</a></li><li><a href="entertainment.html">Entertainment</a></li><li><a href="multimedia.html">Multimedia</a></li><li><a href="team.html">Team</a></li></ul></div>
+        <div class="footer-col"><h4>Topics</h4><ul><li><a href="#">Lifestyle</a></li><li><a href="#">Culture</a></li><li><a href="#">Technology</a></li><li><a href="#">Travel</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 PULSE Magazine. All rights reserved.</p><div><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ham').addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('open'));
+    const obs = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('show')), {threshold:0.1});
+    document.querySelectorAll('[data-reveal]').forEach(el => obs.observe(el));
+
+    if (window.innerWidth < 760) document.getElementById('topStory').style.gridTemplateColumns = '1fr';
+
+    function filter(cat, btn) {
+      document.querySelectorAll('#articleGrid article').forEach(a => a.style.display = (cat === 'all' || a.dataset.cat === cat) ? '' : 'none');
+      document.querySelectorAll('[onclick]').forEach(b => { b.className = b.className.replace('btn-dark','btn-outline'); });
+      btn.className = btn.className.replace('btn-outline','btn-dark');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PULSE Magazine — Lifestyle, Culture & Tech</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="index.html" class="logo">PULSE<span>.</span></a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="features.html">Features</a>
+        <a href="entertainment.html">Entertainment</a>
+        <a href="multimedia.html">Multimedia</a>
+        <a href="team.html">Team</a>
+      </nav>
+      <button class="hamburger" id="ham"><span></span><span></span><span></span></button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="entertainment.html">Entertainment</a>
+      <a href="multimedia.html">Multimedia</a>
+      <a href="team.html">Editorial Team</a>
+    </nav>
+    <div class="cat-bar">
+      <div class="cat-bar-inner">
+        <a class="cat-link active" href="#">Lifestyle</a>
+        <a class="cat-link" href="#">Culture</a>
+        <a class="cat-link" href="#">Technology</a>
+        <a class="cat-link" href="#">Entertainment</a>
+        <a class="cat-link" href="#">Travel</a>
+        <a class="cat-link" href="#">Food</a>
+        <a class="cat-link" href="#">Fashion</a>
+        <a class="cat-link" href="#">Opinion</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section style="background:var(--black);padding:0;">
+    <div style="max-width:1140px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr;min-height:520px;">
+      <!-- Main Feature -->
+      <a href="features.html" style="display:flex;flex-direction:column;justify-content:flex-end;padding:3rem;background:linear-gradient(to top,rgba(0,0,0,0.9) 0%,rgba(0,0,0,0.3) 60%,transparent 100%),linear-gradient(135deg,#2C1A0E,#5C3A22);position:relative;overflow:hidden;text-decoration:none;">
+        <div style="position:absolute;top:0;right:0;bottom:0;left:0;display:flex;align-items:center;justify-content:center;font-size:9rem;opacity:0.15;">🌍</div>
+        <div style="position:relative;">
+          <span class="tag" style="margin-bottom:0.75rem;display:inline-block;">Cover Story</span>
+          <h1 style="font-family:'Libre Baskerville',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);color:white;line-height:1.15;font-weight:700;margin-bottom:0.75rem;">The Creative Renaissance: How a New Generation Is Rewriting the Rules</h1>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.65);line-height:1.6;">From Limkokwing Main Campus to MP Campus, Fashion designer to Graphic design — a bold new wave of artists, designers, and storytellers is reshaping global culture on African terms.</p>
+          <div style="margin-top:1rem;font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);">By Pulane Ramaisa · 12 min read</div>
+        </div>
+      </a>
+      <!-- Side Stories -->
+      <div style="display:flex;flex-direction:column;border-left:1px solid rgba(255,255,255,0.08);">
+        <a href="features.html" style="flex:1;padding:1.75rem;border-bottom:1px solid rgba(255,255,255,0.08);display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(to top,rgba(0,0,0,0.8),rgba(0,0,0,0.2)),linear-gradient(135deg,#1A2A4A,#2C4A8C);position:relative;overflow:hidden;text-decoration:none;">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;opacity:0.12;">💻</div>
+          <div style="position:relative;"><span class="tag tag-tech" style="display:inline-block;margin-bottom:0.5rem;">Technology</span><h3 style="font-family:'Libre Baskerville',serif;font-size:1.05rem;color:white;line-height:1.35;font-weight:700;">AI is Changing How We Make Music — Is That a Good Thing?</h3><div style="font-size:0.7rem;color:rgba(255,255,255,0.45);margin-top:0.4rem;">5 min read</div></div>
+        </a>
+        <a href="entertainment.html" style="flex:1;padding:1.75rem;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(to top,rgba(0,0,0,0.8),rgba(0,0,0,0.2)),linear-gradient(135deg,#3A1A4A,#6B2A8C);position:relative;overflow:hidden;text-decoration:none;">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;opacity:0.12;">🎬</div>
+          <div style="position:relative;"><span class="tag tag-ent" style="display:inline-block;margin-bottom:0.5rem;">Entertainment</span><h3 style="font-family:'Libre Baskerville',serif;font-size:1.05rem;color:white;line-height:1.35;font-weight:700;">The 10 Most Anticipated Films of 2025, Ranked</h3><div style="font-size:0.7rem;color:rgba(255,255,255,0.45);margin-top:0.4rem;">7 min read</div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFESTYLE STORIES -->
+  <section style="padding:4rem 0 3rem;">
+    <div class="container">
+      <div class="sec-head" data-reveal>
+        <h2>Lifestyle</h2>
+        <a href="features.html">See All →</a>
+      </div>
+      <div class="grid-3">
+        <article class="article-card" data-reveal data-delay="1">
+          <img src="Livijng.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-lifestyle">Lifestyle</span><span class="card-date">Mar 10, 2025</span></div>
+            <h3 class="card-title">The Slow Living Movement That's Taking Over Our Feeds</h3>
+            <p class="card-excerpt">People are logging off, slowing down, and finding meaning in the mundane — and social media can't stop watching.</p>
+            <a href="features.html" class="card-read">Read More →</a>
+          </div>
+        </article>
+        <article class="article-card" data-reveal data-delay="2">
+            <img src="plant.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-lifestyle">Food</span><span class="card-date">Mar 8, 2025</span></div>
+            <h3 class="card-title">Plant-Based Diets Are Booming — Here's What the Science Actually Says</h3>
+            <p class="card-excerpt">Beyond the hype and the Instagram posts, nutritionists break down what eating plant-forward really does to your body.</p>
+            <a href="features.html" class="card-read">Read More →</a>
+          </div>
+        </article>
+        <article class="article-card" data-reveal data-delay="3">
+          <img src="lesotho.jpg" alt="">
+          <div class="card-body">
+            <div class="card-meta"><span class="tag tag-lifestyle">Travel</span><span class="card-date">Mar 6, 2025</span></div>
+            <h3 class="card-title">Why Lesotho is Africa's Best-Kept Travel Secret</h3>
+            <p class="card-excerpt">Mountains, horses, and a culture entirely its own — the Kingdom in the Sky is finally getting the recognition it deserves.</p>
+            <a href="features.html" class="card-read">Read More →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CULTURE BANNER -->
+  <section style="background:var(--warm-gray);padding:3rem 0;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;" id="cultureBanner" data-reveal>
+        <div>
+          <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:0.5rem;">Culture Deep Dive</div>
+          <h2 style="font-family:'Libre Baskerville',serif;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;line-height:1.2;margin-bottom:1rem;">Fashion Meets Identity: How Streetwear Became Political</h2>
+          <p style="font-size:0.88rem;color:var(--mid-gray);line-height:1.7;margin-bottom:1.5rem;">A hoodie is never just a hoodie. Explore how a generation is using clothing as protest, pride, and self-determination.</p>
+          <a href="features.html" class="btn btn-dark">Read the Story</a>
+        </div>
+        <img src="fashion.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY + ENTERTAINMENT SPLIT -->
+  <section style="padding:4rem 0;">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;" id="splitSection">
+        <!-- Tech -->
+        <div data-reveal>
+          <div class="sec-head"><h2>Technology</h2><a href="features.html">See All →</a></div>
+          <div style="display:flex;flex-direction:column;gap:1.25rem;">
+            <a href="features.html" style="display:flex;gap:1rem;align-items:flex-start;padding-bottom:1.25rem;border-bottom:1px solid var(--border);">
+              <div style="width:80px;height:80px;border-radius:6px;background:linear-gradient(135deg,#1A2A4A,#2C4A8C);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2rem;">🤖</div>
+              <div>
+                <span class="tag tag-tech" style="margin-bottom:0.4rem;display:inline-block;">AI</span>
+                <h4 style="font-family:'Libre Baskerville',serif;font-size:0.95rem;font-weight:700;line-height:1.35;margin-bottom:0.3rem;transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color=''">ChatGPT vs Gemini vs Claude: Which AI Actually Wins in 2025?</h4>
+                <div style="font-size:0.72rem;color:var(--mid-gray);">6 min read · Mar 9</div>
+              </div>
+            </a>
+            <a href="features.html" style="display:flex;gap:1rem;align-items:flex-start;padding-bottom:1.25rem;border-bottom:1px solid var(--border);">
+              <div style="width:80px;height:80px;border-radius:6px;background:linear-gradient(135deg,#1A4A2E,#2E8C5C);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2rem;">🔋</div>
+              <div>
+                <span class="tag tag-tech" style="margin-bottom:0.4rem;display:inline-block;">Green Tech</span>
+                <h4 style="font-family:'Libre Baskerville',serif;font-size:0.95rem;font-weight:700;line-height:1.35;margin-bottom:0.3rem;transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color=''">The Solar Revolution Is Quietly Changing Africa's Energy Future</h4>
+                <div style="font-size:0.72rem;color:var(--mid-gray);">8 min read · Mar 7</div>
+              </div>
+            </a>
+            <a href="features.html" style="display:flex;gap:1rem;align-items:flex-start;">
+              <div style="width:80px;height:80px;border-radius:6px;background:linear-gradient(135deg,#4A1A3A,#8C2E6B);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2rem;">📱</div>
+              <div>
+                <span class="tag tag-tech" style="margin-bottom:0.4rem;display:inline-block;">Social Media</span>
+                <h4 style="font-family:'Libre Baskerville',serif;font-size:0.95rem;font-weight:700;line-height:1.35;margin-bottom:0.3rem;transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color=''">Is Screen Time Really Ruining Our Brains? The Honest Answer</h4>
+                <div style="font-size:0.72rem;color:var(--mid-gray);">5 min read · Mar 5</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!-- Entertainment -->
+        <div data-reveal data-delay="2">
+          <div class="sec-head"><h2>Entertainment</h2><a href="entertainment.html">See All →</a></div>
+          <div style="display:flex;flex-direction:column;gap:1.25rem;">
+            <a href="entertainment.html" style="display:flex;gap:1rem;align-items:flex-start;padding-bottom:1.25rem;border-bottom:1px solid var(--border);">
+              <div style="width:80px;height:80px;border-radius:6px;background:linear-gradient(135deg,#3A1A4A,#6B2A8C);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2rem;">🎵</div>
+              <div>
+                <span class="tag tag-ent" style="margin-bottom:0.4rem;display:inline-block;">Music</span>
+                <h4 style="font-family:'Libre Baskerville',serif;font-size:0.95rem;font-weight:700;line-height:1.35;margin-bottom:0.3rem;transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color=''">Amapiano Turns 10: How South Africa's Beat Conquered the World</h4>
+                <div style="font-size:0.72rem;color:var(--mid-gray);">9 min read · Mar 11</div>
+              </div>
+            </a>
+            <a href="entertainment.html" style="display:flex;gap:1rem;align-items:flex-start;padding-bottom:1.25rem;border-bottom:1px solid var(--border);">
+              <div style="width:80px;height:80px;border-radius:6px;background:linear-gradient(135deg,#3A2E1A,#7A5E2E);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2rem;">🎬</div>
+              <div>
+                <span class="tag tag-ent" style="margin-bottom:0.4rem;display:inline-block;">Film</span>
+                <h4 style="font-family:'Libre Baskerville',serif;font-size:0.95rem;font-weight:700;line-height:1.35;margin-bottom:0.3rem;transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color=''">Nollywood 2025: The Films That Are Changing the Game</h4>
+                <div style="font-size:0.72rem;color:var(--mid-gray);">7 min read · Mar 10</div>
+              </div>
+            </a>
+            <a href="entertainment.html" style="display:flex;gap:1rem;align-items:flex-start;">
+              <div style="width:80px;height:80px;border-radius:6px;background:linear-gradient(135deg,#1A3A5C,#2E6A9C);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:2rem;">📺</div>
+              <div>
+                <span class="tag tag-ent" style="margin-bottom:0.4rem;display:inline-block;">TV</span>
+                <h4 style="font-family:'Libre Baskerville',serif;font-size:0.95rem;font-weight:700;line-height:1.35;margin-bottom:0.3rem;transition:color 0.2s;" onmouseover="this.style.color='var(--accent)'" onmouseout="this.style.color=''">The Best Series on Netflix Right Now (March 2025)</h4>
+                <div style="font-size:0.72rem;color:var(--mid-gray);">4 min read · Mar 8</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section style="background:var(--black);padding:3.5rem 0;">
+    <div class="container" style="max-width:600px;text-align:center;" data-reveal>
+      <div style="font-size:0.7rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:0.5rem;">Newsletter</div>
+      <h2 style="font-family:'Libre Baskerville',serif;font-size:1.8rem;color:white;margin-bottom:0.75rem;">Stay in the Loop</h2>
+      <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);margin-bottom:1.5rem;">The best of PULSE delivered every Thursday — stories, playlists, and picks you'll actually care about.</p>
+      <div style="display:flex;gap:0.5rem;max-width:420px;margin:0 auto;">
+        <input type="email" placeholder="your@email.com" style="flex:1;padding:0.75rem 1rem;border:none;border-radius:3px;font-family:'Montserrat',sans-serif;font-size:0.85rem;outline:none;" />
+        <button class="btn btn-accent">Subscribe</button>
+      </div>
+      <p style="font-size:0.7rem;color:rgba(255,255,255,0.25);margin-top:0.75rem;">No spam, ever. Unsubscribe any time.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">PULSE<span>.</span></div>
+          <p class="footer-tagline">Your guide to the ideas, culture, and conversations shaping the modern world.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">𝐟</a>
+            <a href="#" class="social-btn">𝕏</a>
+            <a href="#" class="social-btn">▶</a>
+            <a href="#" class="social-btn">◎</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Sections</h4>
+          <ul>
+            <li><a href="features.html">Feature Stories</a></li>
+            <li><a href="entertainment.html">Entertainment</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+            <li><a href="team.html">Editorial Team</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Topics</h4>
+          <ul>
+            <li><a href="#">Lifestyle</a></li>
+            <li><a href="#">Culture</a></li>
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">Travel</a></li>
+            <li><a href="#">Fashion</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 PULSE Magazine. All rights reserved.</p>
+        <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Contact</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ham').addEventListener('click', () => document.getElementById('mobileNav').classList.toggle('open'));
+    const obs = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('show')), { threshold: 0.1 });
+    document.querySelectorAll('[data-reveal]').forEach(el => obs.observe(el));
+
+    // Responsive splits
+    if (window.innerWidth < 760) {
+      document.getElementById('cultureBanner').style.gridTemplateColumns = '1fr';
+      document.getElementById('splitSection').style.gridTemplateColumns = '1fr';
+    }
+  </script>
+</body>
+</html>
